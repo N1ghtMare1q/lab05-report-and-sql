@@ -1,0 +1,33 @@
+BEGIN
+INSERT 0 1
+UPDATE 1
+      title       | price  | stock 
+------------------+--------+-------
+ Lab05 audit test | 115.00 |     3
+(1 row)
+
+DELETE 1
+ operation | table_name | changed_by | old_price | new_price 
+-----------+------------+------------+-----------+-----------
+ INSERT    | books      | postgres   |           | 100.00
+ UPDATE    | books      | postgres   | 100.00    | 115.00
+ DELETE    | books      | postgres   | 115.00    | 
+(3 rows)
+
+DO
+psql:<stdin>:25: NOTICE:  Validation rejected invalid ISBN: ISBN must contain 13 digits
+ROLLBACK
+SET
+     current_user     | count 
+----------------------+-------
+ lab05_catalog_reader |    10
+(1 row)
+
+ can_update_books | can_read_customers | can_read_audit 
+------------------+--------------------+----------------
+ f                | f                  | f
+(1 row)
+
+DO
+psql:<stdin>:42: NOTICE:  UPDATE rejected: permission denied for table books
+RESET

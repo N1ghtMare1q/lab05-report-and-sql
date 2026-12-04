@@ -1,0 +1,10 @@
+ current_database | books | orders | bench_orders | editable_catalog_rows | bench_indexes | lab05_triggers | reader_select | reader_update 
+------------------+-------+--------+--------------+-----------------------+---------------+----------------+---------------+---------------
+ bookstore_lab05  |    10 |     10 |       120000 |                    10 |             6 |              2 | t             | f
+(1 row)
+
+     current_database     | books | orders | bench_orders | editable_catalog_rows | bench_indexes | lab05_triggers | reader_select | reader_update 
+--------------------------+-------+--------+--------------+-----------------------+---------------+----------------+---------------+---------------
+ bookstore_lab05_restored |    10 |     10 |       120000 |                    10 |             6 |              2 | t             | f
+(1 row)
+

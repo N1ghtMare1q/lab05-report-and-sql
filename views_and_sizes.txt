@@ -1,0 +1,24 @@
+       name        | titles | copies_in_stock 
+-------------------+--------+-----------------
+ Історичний роман  |      1 |               4
+ Бурлескна поема   |      1 |               5
+ Дитяча література |      1 |              10
+(3 rows)
+
+    full_name    | completed_orders | total_spent 
+-----------------+------------------+-------------
+ Олена Коваль    |                2 |     1250.00
+ Олексій Лисенко |                1 |      780.00
+ Наталія Ткачук  |                1 |      580.00
+(3 rows)
+
+       indexrelname       |  size   
+--------------------------+---------
+ idx_bench_cancelled_date | 56 kB
+ idx_bench_completed_date | 3648 kB
+ idx_bench_customer_date  | 3720 kB
+ idx_bench_date_status    | 4776 kB
+ idx_bench_status_date    | 4776 kB
+ orders_pkey              | 2640 kB
+(6 rows)
+
